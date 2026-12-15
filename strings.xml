@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AKSHAY AI</string>
+    <string name="accessibility_service_label">AKSHAY AI सहायक नियंत्रण</string>
+    <string name="accessibility_service_description">AKSHAY AI केवल आपके द्वारा स्पष्ट रूप से अधिकृत किए गए नेविगेशन कार्यों (जैसे स्क्रॉल करना, होम या बैक जाना) के लिए इस एक्सेसिबिलिटी सेवा का उपयोग करता है। यह कभी भी स्क्रीन लॉक या सुरक्षा संवाद को बायपास नहीं करता और न ही गुप्त रूप से ऑडियो रिकॉर्ड करता है।</string>
+</resources>
